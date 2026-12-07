@@ -4,7 +4,7 @@
 
 TrueNegative is a film-scanning companion for **TrueRenderer** and a **standalone macOS app**. Choose what to capture on a full-screen preview, organise scans by roll, and keep a TIFF master for each frame. If you already use TrueRenderer, send a scan straight to **Develop** and adjust it while keeping the original TIFF intact.
 
-[Ask about pricing and availability](mailto:truerenderer@gmail.com?subject=TrueNegative%20purchase%20enquiry) · [Check scanner compatibility](#scanner-compatibility) · [See the TrueRenderer workflow](#from-scan-to-develop)
+[Ask about pricing and availability](mailto:truerenderer@gmail.com?subject=TrueNegative%20purchase%20enquiry) · [System requirements](#system-requirements) · [See the TrueRenderer workflow](#from-scan-to-develop)
 
 [![TrueNegative scan workspace in English with six numbered frames, the framing tools and 16-bit capture settings](assets/truenegative-scan-workspace.jpg)](assets/truenegative-scan-workspace.jpg)
 
@@ -35,18 +35,11 @@ TrueNegative is a film-scanning companion for **TrueRenderer** and a **standalon
 
 [See the full-screen TrueRenderer grid](assets/truerenderer-grid-fullscreen.jpg)
 
-## Scanner compatibility
+## System requirements
 
-**Current TrueNegative build** · Apple Silicon Mac with macOS 13 or later. Acquisition uses a compatible SANE installation or a manufacturer driver recognised by macOS Image Capture. Install the driver separately. The current installer requires a separately supplied firmware file for the Epson 2480 on SANE.
+TrueNegative currently runs on Apple Silicon Macs with macOS 13 or later. Scanning requires a compatible SANE installation or a scanner driver recognised by macOS Image Capture. Install the driver separately, along with any firmware it requires.
 
-| Status | Scanner | What you can rely on |
-|---|---|---|
-| **Verified on hardware** | Epson Perfection 2480 Photo | Reflective flatbed scanning tested over USB with SANE `snapscan` and Epson `esfw41.bin`, including 16-bit RGB capture. Film transparency remains to be verified on this model. |
-| **Driver candidates** | Epson Perfection V700, V750, V800 and V850 | SANE lists these models for `epson2`. Film capture in TrueNegative still requires verification on each model. |
-| **Driver candidates** | Plustek OpticFilm 7200–7600 series and original 8100 and 8200i | Check the exact model and USB ID against SANE `genesys`. For the original 8100 and 8200i, the IDs are `07b3:130c` and `07b3:130d`. TrueNegative has yet to verify these units on hardware. |
-| **Manufacturer-driver candidates** | Epson Perfection V500, V550 and V600, and newer Plustek OpticFilm families | Ask about your exact model and Mac version before buying. The available driver and the functions it exposes vary by scanner and hardware revision. |
-
-The macOS Image Capture panel provides its own preview and controls. TrueNegative's custom frame outlines and preview eyedroppers are available through the SANE workflow. Windows scanner acquisition is planned. [SANE device list](https://www.sane-project.org/sane-mfgs.html) · [Epson 2480 driver information](https://snapscan.sourceforge.net/index.html)
+The macOS Image Capture panel provides its own preview and controls. TrueNegative's custom frame outlines and preview eyedroppers are available through the SANE workflow. Windows scanner acquisition is planned.
 
 ## Purchase enquiries
 
