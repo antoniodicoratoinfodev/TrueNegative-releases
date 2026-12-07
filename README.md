@@ -6,6 +6,10 @@ TrueNegative is a film-scanning companion for **TrueRenderer** and a **standalon
 
 [Ask about pricing and availability](mailto:truerenderer@gmail.com?subject=TrueNegative%20purchase%20enquiry) · [Check scanner compatibility](#scanner-compatibility) · [See the TrueRenderer workflow](#from-scan-to-develop)
 
+[![TrueNegative scan workspace in English with six numbered frames, the framing tools and 16-bit capture settings](assets/truenegative-scan-workspace.jpg)](assets/truenegative-scan-workspace.jpg)
+
+*TrueNegative with a simulated film-holder preview and six frames outlined for capture.*
+
 ## What you can do
 
 - **Frame each scan precisely.** Draw a rectangle or trace a custom outline on the SANE preview. Zoom and rotate the preview to place the frame edges accurately.
@@ -21,11 +25,15 @@ TrueNegative is a film-scanning companion for **TrueRenderer** and a **standalon
 
 ## From scan to Develop
 
-The full-screen views below show TrueRenderer on macOS, where you review and develop a scan after capture. The photographs are demonstration images from the U.S. National Park Service.
+**Frame the roll in TrueNegative.** Full-screen preview keeps the film and the numbered scan areas in view.
+
+[![TrueNegative in full-screen preview with six numbered scan areas](assets/truenegative-preview-fullscreen.jpg)](assets/truenegative-preview-fullscreen.jpg)
+
+**Continue in TrueRenderer.** Develop lets you refine white balance and exposure before exporting a finished copy.
 
 [![TrueRenderer in full-screen Develop with the photograph, histogram and editing controls](assets/truerenderer-develop-fullscreen.jpg)](assets/truerenderer-develop-fullscreen.jpg)
 
-[![TrueRenderer's full-screen grid for reviewing a series of photographs](assets/truerenderer-grid-fullscreen.jpg)](assets/truerenderer-grid-fullscreen.jpg)
+[See the full-screen TrueRenderer grid](assets/truerenderer-grid-fullscreen.jpg)
 
 ## Scanner compatibility
 
