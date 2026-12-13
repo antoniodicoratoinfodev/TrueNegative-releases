@@ -25,6 +25,10 @@ TrueNegative is a film-scanning companion for **TrueRenderer** and a **standalon
 
 ## From scan to Develop
 
+**Set up the scanner.** Choose the source, resolution and bit depth, then select **Preview scan** to see the film.
+
+[![TrueNegative 0.1.7 build 35 showing the 3D scanner and capture settings for a simulated device](assets/truenegative-scanner-ready.jpg)](assets/truenegative-scanner-ready.jpg)
+
 **Frame the roll in TrueNegative.** Full-screen preview keeps the film and the numbered scan areas in view.
 
 [![TrueNegative in full-screen preview with six numbered scan areas](assets/truenegative-preview-fullscreen.jpg)](assets/truenegative-preview-fullscreen.jpg)
