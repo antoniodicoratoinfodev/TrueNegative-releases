@@ -1,6 +1,6 @@
 # TrueNegative
 
-**Scan film and prints on your Mac.**
+**Scan film and prints.**
 
 [![TrueNegative showing a 3D view of a scanner ready to use](assets/truenegative-scanner-ready.jpg)](assets/truenegative-scanner-ready.jpg)
 
@@ -28,11 +28,13 @@ Keep your original scan and create a finished copy in **Develop**. Adjust colour
 
 ## Compatibility
 
-TrueNegative is available for Macs with Apple silicon running macOS 13 or later. Scanner support and available features vary by model.
+**Windows · macOS · Linux**
+
+Scanner support and availability vary by platform and model. Contact us to confirm compatibility with your setup.
 
 ## Purchase enquiries
 
-Email [truerenderer@gmail.com](mailto:truerenderer@gmail.com?subject=TrueNegative%20purchase%20enquiry) for pricing, availability and help checking your scanner. Include the scanner model, macOS version and film formats you use.
+Email [truerenderer@gmail.com](mailto:truerenderer@gmail.com?subject=TrueNegative%20purchase%20enquiry) for pricing, availability and help checking your scanner. Include your scanner model, operating system and version, and the film formats you use.
 
 ## License and image credits
 
