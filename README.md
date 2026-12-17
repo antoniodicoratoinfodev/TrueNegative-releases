@@ -1,10 +1,10 @@
-# TrueNegative
+<p align="center"><img src="assets/truenegative-logo.png" width="270" alt="TrueNegative"></p>
+
+<h1 align="center">TrueNegative</h1>
 
 Scan film and prints, develop each frame and keep the original TIFFs together by roll. Work in TrueNegative on its own or send your scans to [TrueRenderer](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases) for cataloguing and layered editing.
 
-[**Download for Mac · PKG · 48 MB**](https://github.com/antoniodicoratoinfodev/TrueNegative-releases/releases/download/v0.1.7-macos.20261217/TrueNegative-0.1.7-macos-arm64.pkg) · **0.1.7 beta · build 41** · [Release notes](https://github.com/antoniodicoratoinfodev/TrueNegative-releases/releases/tag/v0.1.7-macos.20261217) · [SHA-256](https://github.com/antoniodicoratoinfodev/TrueNegative-releases/releases/download/v0.1.7-macos.20261217/SHA256SUMS.txt)
-
-**Apple Silicon · macOS 13 or later.** A compatible SANE driver and `scanimage` are required for capture. [Check compatibility](#compatibility) before installing.
+**Mac beta · 0.1.7 · build 41** · Apple Silicon · macOS 13 or later. Capture requires a compatible SANE driver and `scanimage`. [Check scanner compatibility](#compatibility) or [ask about availability](#purchase-enquiries).
 
 [![TrueNegative in full screen with a connected scanner ready for a preview](assets/truenegative-scanner-ready.jpg)](assets/truenegative-scanner-ready.jpg)
 
@@ -69,7 +69,7 @@ Use **Roll archive → Open a roll…** to revisit earlier scans. **Send again**
 
 ## Edit in TrueRenderer
 
-Install [TrueRenderer for Mac](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases#downloads) separately. In build 155, **File → Film scanning…** launches TrueNegative with the active profile and theme. The first import reads each frame’s development settings, including manual conversion. Compare versions, retouch in layers, then export a finished copy.
+With [TrueRenderer for Mac](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases) installed, you can continue editing without exporting a copy. In build 155, **File → Film scanning…** launches TrueNegative with the active profile and theme. The first import reads each frame’s development settings, including manual conversion. Compare versions, retouch in layers, then export a finished copy.
 
 [![Full-screen Develop view in TrueRenderer build 155 with a sample landscape](assets/truerenderer-develop-fullscreen.jpg)](assets/truerenderer-develop-fullscreen.jpg)
 
@@ -77,11 +77,9 @@ Install [TrueRenderer for Mac](https://github.com/antoniodicoratoinfodev/TrueRen
 
 ## Compatibility
 
-**Mac installation.** Quit TrueNegative before updating. Open the PKG and follow the installer, then launch TrueNegative from Applications. The beta installer is unsigned. The app is ad-hoc signed and has not been notarized.
-
 **Scanner support.** The driver determines available sources, bit depths and resolutions. The Mac beta uses SANE. Drivers and firmware are separate. The Epson Perfection 2480 Photo uses the `snapscan` backend. In **Driver setup**, select the manufacturer's `esfw41.bin` if required. Choose **Transparency Adapter** for film. Preview holder position A for frames 1–3, then move to B and preview again for 4–6.
 
-For **Windows, macOS or Linux**, contact us to check availability for your scanner and film format. The download above is for Apple Silicon Macs.
+For **Windows, macOS or Linux**, contact us to check availability for your scanner and film format.
 
 ## Purchase enquiries
 
