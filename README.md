@@ -12,7 +12,7 @@ Scan film and prints, develop each frame and keep the original TIFFs together by
 
 ## Watch a scan
 
-These four loops show the same **simulated scan** in build 41. Follow the film as it loads, advances and stops for each pass of the light. Click a loop to open it at full size.
+Watch the same **simulated scan** from two angles in TrueNegative build 41. Each loop starts and ends with the lid closed. The animation runs at 60 fps as the film loads, advances and stops for each pass of the light. Click a view to open it at full size.
 
 | Camera | Whole scanner | Zoom in on film |
 | --- | --- | --- |
@@ -32,19 +32,20 @@ The lid opens when the driver detects a scanner. The amber light signals a searc
 3. Before scanning, open **Develop** and select a frame number. Adjust light, curves, colour, crop, geometry, optics, detail and local masks. Each frame has its own adjustments and undo history. **From Scanner** restores its starting settings. The preview helps with tone and framing. Check sharpness on the final scan.
 4. Return to **Scanner** and choose **Scan frames**. With no outlines, **Scan TIFF** reads the area specified in the driver.
 
-[![Six numbered areas on a simulated holder with the Scanner controls visible](assets/truenegative-scan-workspace.jpg)](assets/truenegative-scan-workspace.jpg)
+[![Two real 35 mm negatives outlined in capture order with the Scanner controls visible](assets/truenegative-scan-workspace.jpg)](assets/truenegative-scan-workspace.jpg)
 
-*The sample holder uses six positive frames. Use **Tools** to hide the controls in full screen. Zoom with the wheel or trackpad, pan with Shift-scroll or the middle mouse button, and choose **Fit** to see the whole bed.*
+*This simulated scanner bed shows two real 35 mm negatives. The numbers mark the order in which the scanner will read them. Use **Tools** to hide the controls in full screen. Zoom with the wheel or trackpad, pan with Shift-scroll or the middle mouse button, and choose **Fit** to see the whole bed.*
 
-[![Full-screen bed preview with controls hidden and all six numbered areas visible](assets/truenegative-preview-fullscreen.jpg)](assets/truenegative-preview-fullscreen.jpg)
+[![Both rose negatives on the full-screen scanner bed with Tools hidden](assets/truenegative-preview-fullscreen.jpg)](assets/truenegative-preview-fullscreen.jpg)
 
 ## From negative to positive
 
-The two screenshots show **the same 35 mm colour negative**, scanned on an Epson Perfection 2480 Photo. Switch **Original** on to see the scanner data, then off to check the developed image. Open either screenshot to inspect the controls and histogram.
+These two frames of a rose were scanned on an **Epson Perfection 2480 Photo**. In the **TIFF** tab, turn **Original** on to see the negative, then turn it off to see the positive. **Auto color** measures each frame separately. Click a screenshot to inspect the histogram and channel settings at full size.
 
-| Original TIFF | Auto color |
-| --- | --- |
-| [![Original colour negative of a rose in the TIFF tab](assets/rose-negative.jpg)](assets/rose-negative.jpg) | [![The rose after colour conversion, with the three measured channel ranges](assets/rose-positive.jpg)](assets/rose-positive.jpg) |
+| Frame | Negative · Original TIFF | Positive · Auto color |
+| :---: | :---: | :---: |
+| **01** | [![Frame 1 · original colour negative of a rose](assets/rose-negative.jpg)](assets/rose-negative.jpg) | [![Frame 1 · red rose against a yellow background](assets/rose-positive.jpg)](assets/rose-positive.jpg) |
+| **02** | [![Frame 2 · original colour negative of the backlit rose](assets/rose-2-negative.jpg)](assets/rose-2-negative.jpg) | [![Frame 2 · bright pink petals and a diagonal stem after conversion](assets/rose-2-positive.jpg)](assets/rose-2-positive.jpg) |
 
 - **Film base and white balance.** Use **Sample film base** on clear, developed film away from lettering and perforations. Use **WB eyedropper** on a neutral grey to share a white point across the batch. The scanner measures these points again at capture. Leave **WB in Develop** selected for per-frame balancing.
 - **Auto color.** For colour negatives with **WB in Develop**, TrueNegative measures the shadow and highlight range of each RGB channel for each frame. Check the final TIFF because the preview uses fewer pixels.
@@ -89,7 +90,7 @@ Email [truerenderer@gmail.com](mailto:truerenderer@gmail.com?subject=TrueNegativ
 
 TrueNegative is proprietary software by Antonio Dicorato. See the [license](LICENSE). Third-party components remain subject to their own licences.
 
-The rose is from a real film scan. The simulated holder and TrueRenderer screenshots use public-domain U.S. National Park Service photographs. Credits and original sources are listed below.
+The rose photographs come from two original 35 mm film scans. The TrueRenderer screenshots use public-domain U.S. National Park Service photographs. Credits and original sources are listed below.
 
 - *Grand Teton – Sunrise* and *Avalanche Lake* — NPS / David Restivo. [Grand Teton – Sunrise](https://commons.wikimedia.org/wiki/File:Grand_Teton_National_Park_(33106145651).jpg) · [Avalanche Lake](https://commons.wikimedia.org/wiki/File:Avalanche_Lake,_Glacier_National_Park.jpg)
 - *Grand Teton – Winter* — National Park Service. [Grand Teton – Winter](https://commons.wikimedia.org/wiki/File:Grand_Teton_in_Winter-NPS.jpg)
