@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/truenegative-logo.png" width="270" alt="TrueNegative"></p>
+<p align="center"><img src="assets/truenegative-logo.png" width="135" alt="TrueNegative"></p>
 
 <h1 align="center">TrueNegative</h1>
 
