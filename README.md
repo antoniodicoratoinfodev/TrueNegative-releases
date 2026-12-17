@@ -16,8 +16,8 @@ Watch the same **simulated scan** from two angles in TrueNegative build 41. Each
 
 | Camera | Whole scanner | Zoom in on film |
 | --- | --- | --- |
-| **Isometric** · side view | [![Three-quarter view of the entire scanner loading a roll and reading frames](assets/scan-isometric.webp)](assets/scan-isometric.webp) | [![Three-quarter close-up of the film advancing under the scanning light](assets/scan-isometric-zoom.webp)](assets/scan-isometric-zoom.webp) |
-| **Front** | [![Full scanner seen from the front during a simulated scan](assets/scan-front.webp)](assets/scan-front.webp) | [![Front close-up of the film holder and moving light](assets/scan-front-zoom.webp)](assets/scan-front-zoom.webp) |
+| **Isometric** · side view | [![Three-quarter view of the entire scanner loading a roll and reading frames](assets/preview/scan-isometric.webp)](assets/scan-isometric.webp) | [![Three-quarter close-up of the film advancing under the scanning light](assets/preview/scan-isometric-zoom.webp)](assets/scan-isometric-zoom.webp) |
+| **Front** | [![Full scanner seen from the front during a simulated scan](assets/preview/scan-front.webp)](assets/scan-front.webp) | [![Front close-up of the film holder and moving light](assets/preview/scan-front-zoom.webp)](assets/scan-front-zoom.webp) |
 
 Choose **Appearance → Scanner animation → Isometric** or **Front**. Toggle **Zoom in on film** even while scanning. The view returns to the whole scanner when reading stops. With a preview already open, the animation moves to the upper right. On macOS, Reduce Motion replaces it with a still image.
 
