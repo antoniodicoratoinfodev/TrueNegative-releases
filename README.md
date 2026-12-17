@@ -32,11 +32,15 @@ The lid opens when the driver detects a scanner. The amber light signals a searc
 3. Before scanning, open **Develop** and select a frame number. Adjust light, curves, colour, crop, geometry, optics, detail and local masks. Each frame has its own adjustments and undo history. **From Scanner** restores its starting settings. The preview helps with tone and framing. Check sharpness on the final scan.
 4. Return to **Scanner** and choose **Scan frames**. With no outlines, **Scan TIFF** reads the area specified in the driver.
 
+**Negatives.** The two numbered areas on this simulated scanner bed show the capture order for two real 35 mm frames.
+
 [![Two real 35 mm negatives outlined in capture order with the Scanner controls visible](assets/truenegative-scan-workspace.jpg)](assets/truenegative-scan-workspace.jpg)
 
-*This simulated scanner bed shows two real 35 mm negatives. The numbers mark the order in which the scanner will read them. Use **Tools** to hide the controls in full screen. Zoom with the wheel or trackpad, pan with Shift-scroll or the middle mouse button, and choose **Fit** to see the whole bed.*
+**Positives.** Here are the same two frames after individual **Auto color** conversion in TrueNegative, shown in the same order on the simulated bed.
 
-[![Both rose negatives on the full-screen scanner bed with Tools hidden](assets/truenegative-preview-fullscreen.jpg)](assets/truenegative-preview-fullscreen.jpg)
+[![The two developed rose photographs side by side in full screen with Tools hidden](assets/truenegative-preview-positive-fullscreen.jpg)](assets/truenegative-preview-positive-fullscreen.jpg)
+
+*Use **Tools** to hide the controls in full screen. Zoom with the wheel or trackpad, pan with Shift-scroll or the middle mouse button, and choose **Fit** to see the whole bed.*
 
 ## From negative to positive
 
