@@ -16,10 +16,10 @@ Colour and black-and-white film · Automatic conversion · Manual RGB controls �
 
 | Frame | 35 mm negative | Auto color |
 | :---: | :---: | :---: |
-| **01** | [![Frame 1 · original colour negative of a rose](assets/rose-negative.jpg)](assets/rose-negative.jpg) | [![Frame 1 · red rose against a yellow background](assets/rose-positive.jpg)](assets/rose-positive.jpg) |
-| **02** | [![Frame 2 · original colour negative of the backlit rose](assets/rose-2-negative.jpg)](assets/rose-2-negative.jpg) | [![Frame 2 · bright pink petals and a diagonal stem after conversion](assets/rose-2-positive.jpg)](assets/rose-2-positive.jpg) |
+| **01** | [![Frame 1 · colour negative of a rose](assets/rose-negative.jpg)](assets/rose-negative.jpg) | [![Frame 1 · red rose against a yellow background](assets/rose-positive.jpg)](assets/rose-positive.jpg) |
+| **02** | [![Frame 2 · colour negative of the backlit rose](assets/rose-2-negative.jpg)](assets/rose-2-negative.jpg) | [![Frame 2 · bright pink petals and a diagonal stem after conversion](assets/rose-2-positive.jpg)](assets/rose-2-positive.jpg) |
 
-*Scanned with the Epson Perfection 2480 Photo.*
+*Retouched previews of two 35 mm frames scanned with an Epson Perfection 2480 Photo.*
 
 ## Batch scanning
 
