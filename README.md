@@ -2,97 +2,118 @@
 
 <h1 align="center">TrueNegative</h1>
 
-Scan film and prints, develop each frame and keep the original TIFFs together by roll. Work in TrueNegative on its own or send your scans to [TrueRenderer](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases) for cataloguing and layered editing.
+**Film and print scanning for macOS, with individual adjustments for every frame.**
 
-**Mac beta · 0.1.7 · build 41** · Apple Silicon · macOS 13 or later. Capture requires a compatible SANE driver and `scanimage`. [Check scanner compatibility](#compatibility) or [ask about availability](#purchase-enquiries).
+TrueNegative converts negatives, saves the original TIFFs by roll and sends scans to [TrueRenderer](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases) for cataloguing and layered editing. It also works on its own.
+
+**Mac beta 0.1.7 · build 41** · Apple Silicon · macOS 13 or later · Compatible SANE driver and `scanimage` required.
+
+[Scanner compatibility](#compatibility) · [Purchase enquiries](#purchase-enquiries) · [Scan animations](#scan-animations) · [Negative conversion](#from-negative-to-positive)
 
 [![TrueNegative in full screen with a connected scanner ready for a preview](assets/truenegative-scanner-ready.jpg)](assets/truenegative-scanner-ready.jpg)
 
-[Watch a scan](#watch-a-scan) · [Choose frames](#choose-your-frames) · [Develop a negative](#from-negative-to-positive) · [Save and reopen a roll](#keep-your-masters) · [Purchase enquiries](#purchase-enquiries)
+## Key features
 
-## Watch a scan
+- **Batch scanning** captures up to 36 marked areas from a single preview.
+- **Per-frame development** keeps separate adjustments and undo history for each photograph.
+- **Negative conversion** supports colour and black-and-white film, with automatic or manual controls.
+- **Roll archive** keeps each TIFF together with its capture settings.
 
-Watch the same **simulated scan** from two angles in TrueNegative build 41. Each loop starts and ends with the lid closed. The animation runs at 60 fps as the film loads, advances and stops for each pass of the light. Click a view to open it at full size.
+## Scan animations
 
-| Camera | Whole scanner | Zoom in on film |
-| --- | --- | --- |
-| **Isometric** · side view | [![Three-quarter view of the entire scanner loading a roll and reading frames](assets/preview/scan-isometric.webp)](assets/scan-isometric.webp) | [![Three-quarter close-up of the film advancing under the scanning light](assets/preview/scan-isometric-zoom.webp)](assets/scan-isometric-zoom.webp) |
-| **Front** | [![Full scanner seen from the front during a simulated scan](assets/preview/scan-front.webp)](assets/scan-front.webp) | [![Front close-up of the film holder and moving light](assets/preview/scan-front-zoom.webp)](assets/scan-front-zoom.webp) |
+The simulated scanner loads the film, advances each frame and sweeps the light across it. The **Kitten** preview below uses the cat photographs from development build 43. The film artwork only affects the animation.
 
-Choose **Appearance → Scanner animation → Isometric** or **Front**. Toggle **Zoom in on film** even while scanning. The view returns to the whole scanner when reading stops. With a preview already open, the animation moves to the upper right. On macOS, Reduce Motion replaces it with a still image.
+<p align="center"><a href="assets/scan-kitten.webp"><img src="assets/preview/scan-kitten.webp" width="490" alt="Front close-up of the Kitten film strip moving through the scanner"></a></p>
 
-When using TrueNegative on its own, choose one of six themes or **Follow TrueRenderer** in **Appearance**.
+[Kitten at full size](assets/scan-kitten.webp) · All five loops are rendered at 60 fps and encoded as lossless WebP. Each preview links to its full-size animation.
 
-The lid opens when the driver detects a scanner. The amber light signals a search. On a long scan the animation cycles through 35 mm and 120 film. The numbered outlines in your preview determine which areas the driver reads and in what order.
+<details>
+<summary>Isometric view · whole scanner and film close-up</summary>
 
-## Choose your frames
+| Whole scanner | Film close-up |
+| --- | --- |
+| [![Three-quarter view of the entire scanner loading a roll and reading frames](assets/preview/scan-isometric.webp)](assets/scan-isometric.webp) | [![Three-quarter close-up of the film advancing under the scanning light](assets/preview/scan-isometric-zoom.webp)](assets/scan-isometric-zoom.webp) |
 
-1. In **Scanner**, choose **Find scanners** and select a device. Choose the source, colour mode, resolution and bit depth, then use **Check settings**. For a print, choose the flatbed and **Positive**. For negatives, scan a positive transparency and choose **Color negative** or **Black-and-white negative** in TrueNegative.
-2. Select **Preview scan** to see the entire source. Rotate in 90° steps. Drag a **Rectangle** around each frame or use **Suggest frames** and check the edges. For an irregular border, choose **Point outline**, click at least three corners and close the shape at the first point. Combine up to 36 areas.
-3. Before scanning, open **Develop** and select a frame number. Adjust light, curves, colour, crop, geometry, optics, detail and local masks. Each frame has its own adjustments and undo history. **From Scanner** restores its starting settings. The preview helps with tone and framing. Check sharpness on the final scan.
-4. Return to **Scanner** and choose **Scan frames**. With no outlines, **Scan TIFF** reads the area specified in the driver.
+</details>
 
-**Negatives.** The two numbered areas on this simulated scanner bed show the capture order for two real 35 mm frames.
+<details>
+<summary>Front view · whole scanner and film close-up</summary>
+
+| Whole scanner | Film close-up |
+| --- | --- |
+| [![Full scanner seen from the front during a simulated scan](assets/preview/scan-front.webp)](assets/scan-front.webp) | [![Front close-up of the film holder and moving light](assets/preview/scan-front-zoom.webp)](assets/scan-front-zoom.webp) |
+
+</details>
+
+## Frame selection
+
+TrueNegative suggests frame boundaries or accepts rectangles and custom outlines. Numbered areas set the capture order. Each frame has its own crop, curves, colour, detail and local masks.
 
 [![Two real 35 mm negatives outlined in capture order with the Scanner controls visible](assets/truenegative-scan-workspace.jpg)](assets/truenegative-scan-workspace.jpg)
 
-**Positives.** Here are the same two frames after individual **Auto color** conversion in TrueNegative, shown in the same order on the simulated bed.
+<details>
+<summary>The same two frames after automatic conversion</summary>
 
 [![The two developed rose photographs side by side in full screen with Tools hidden](assets/truenegative-preview-positive-fullscreen.jpg)](assets/truenegative-preview-positive-fullscreen.jpg)
 
-*Use **Tools** to hide the controls in full screen. Zoom with the wheel or trackpad, pan with Shift-scroll or the middle mouse button, and choose **Fit** to see the whole bed.*
+</details>
 
 ## From negative to positive
 
-These two frames of a rose were scanned on an **Epson Perfection 2480 Photo**. In the **TIFF** tab, turn **Original** on to see the negative, then turn it off to see the positive. **Auto color** measures each frame separately. Click a screenshot to inspect the histogram and channel settings at full size.
+These two 35 mm frames were scanned on an **Epson Perfection 2480 Photo**. Auto color measures the RGB range of each frame separately, preserving the different lighting in the two photographs.
 
 | Frame | Negative · Original TIFF | Positive · Auto color |
 | :---: | :---: | :---: |
 | **01** | [![Frame 1 · original colour negative of a rose](assets/rose-negative.jpg)](assets/rose-negative.jpg) | [![Frame 1 · red rose against a yellow background](assets/rose-positive.jpg)](assets/rose-positive.jpg) |
 | **02** | [![Frame 2 · original colour negative of the backlit rose](assets/rose-2-negative.jpg)](assets/rose-2-negative.jpg) | [![Frame 2 · bright pink petals and a diagonal stem after conversion](assets/rose-2-positive.jpg)](assets/rose-2-positive.jpg) |
 
-- **Film base and white balance.** Use **Sample film base** on clear, developed film away from lettering and perforations. Use **WB eyedropper** on a neutral grey to share a white point across the batch. The scanner measures these points again at capture. Leave **WB in Develop** selected for per-frame balancing.
-- **Auto color.** For colour negatives with **WB in Develop**, TrueNegative measures the shadow and highlight range of each RGB channel for each frame. Check the final TIFF because the preview uses fewer pixels.
-- **Manual.** Start with the automatic reading. Adjust **Black** and **Span** for each channel, then use **Midpoint** and **Contrast** to shape the common curve. Manual values stay fixed through capture.
-- **Linear density.** Increase **Density scale** to darken midtones. To try a descending tone curve instead, switch to **Positive** first to avoid inverting twice.
+<details>
+<summary>Film base, white balance and conversion modes</summary>
 
-## Keep your masters
+- **Film base and white balance** can use shared samples from clear film and neutral grey, or each frame can have its own white balance in Develop.
+- **Auto color** measures shadows and highlights per channel. The final TIFF can differ from the lower-resolution preview.
+- **Manual** keeps fixed RGB ranges and a shared contrast curve throughout capture.
+- **Linear density** controls midtone brightness through the density scale.
 
-TrueNegative saves a numbered TIFF and a matching `.acquisizione.json` record for each frame. A point outline leaves the surrounding area transparent and keeps the full rectangular scan in `Originali/`. Keep the entire roll together. The roll output format suggests TIFF, JPEG or PNG for later export. Capture always produces TIFF masters.
+</details>
+
+## TIFF masters and roll archive
+
+Each frame has a numbered TIFF and a matching `.acquisizione.json` capture record. Custom outlines leave the surrounding area transparent and preserve the full rectangular scan in `Originali/`.
+
+TrueNegative reopens earlier rolls and exports numbered 16-bit sRGB TIFF copies. Standalone edits last for the session. [TrueRenderer for Mac](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases) imports each frame’s development settings and saves further edits in its catalogue.
+
+<details>
+<summary>Storage locations and TrueRenderer workspace</summary>
 
 Standalone Mac scans are stored in `~/Applications/TrueNegative/Profilo/Scansioni/`. When launched by TrueRenderer, scans go into the active TrueRenderer profile.
-
-Choose a destination for the batch when scanning finishes.
-
-| Choice | What happens next |
-| --- | --- |
-| **TrueNegative** | Check grain, dust and sharpness on the full-resolution masters in **TIFF**. Use **Export TIFF** to save a numbered 16-bit sRGB copy before closing. Edits made here last for the session. |
-| **TrueRenderer** | Open the masters in **Develop** with their capture settings. TrueRenderer keeps further edits in its catalogue. |
-| **Later** | Revisit the most recent batch during this session from **Roll archive → Last scan…**. |
-
-Use **Roll archive → Open a roll…** to revisit earlier scans. **Send again** retries a transfer and **Open master in TrueRenderer…** opens a single frame.
-
-## Edit in TrueRenderer
-
-With [TrueRenderer for Mac](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases) installed, you can continue editing without exporting a copy. In build 155, **File → Film scanning…** launches TrueNegative with the active profile and theme. The first import reads each frame’s development settings, including manual conversion. Compare versions, retouch in layers, then export a finished copy.
 
 [![Full-screen Develop view in TrueRenderer build 155 with a sample landscape](assets/truerenderer-develop-fullscreen.jpg)](assets/truerenderer-develop-fullscreen.jpg)
 
 [See the full-screen TrueRenderer grid](assets/truerenderer-grid-fullscreen.jpg)
 
+</details>
+
 ## Compatibility
 
-**Scanner support.** The driver determines available sources, bit depths and resolutions. The Mac beta uses SANE. Drivers and firmware are separate. The Epson Perfection 2480 Photo uses the `snapscan` backend. In **Driver setup**, select the manufacturer's `esfw41.bin` if required. Choose **Transparency Adapter** for film. Preview holder position A for frames 1–3, then move to B and preview again for 4–6.
+Available sources, resolutions and bit depths depend on the scanner driver. The Mac beta uses SANE. Drivers and firmware are separate.
 
-For **Windows, macOS or Linux**, contact us to check availability for your scanner and film format.
+<details>
+<summary>Epson Perfection 2480 Photo</summary>
+
+The `snapscan` backend may require the manufacturer’s `esfw41.bin` firmware. The Transparency Adapter reads frames 1–3 in holder position A and 4–6 in position B.
+
+</details>
 
 ## Purchase enquiries
 
-Email [truerenderer@gmail.com](mailto:truerenderer@gmail.com?subject=TrueNegative%20purchase%20enquiry) for pricing, availability and help checking your scanner. Include your scanner model, operating system and version, and the film formats you use.
+[Contact Antonio Dicorato](mailto:truerenderer@gmail.com?subject=TrueNegative%20purchase%20enquiry) for pricing and availability on macOS, Windows or Linux. Include the scanner model, operating system version and film formats.
 
 ## License and image credits
 
 TrueNegative is proprietary software by Antonio Dicorato. See the [license](LICENSE). Third-party components remain subject to their own licences.
+
+The [Kitten photographs](assets/scanner-kitten.txt) are CC0 images from Wikimedia Commons, cropped and converted to simulated colour negatives.
 
 The rose photographs come from two original 35 mm film scans. The TrueRenderer screenshots use public-domain U.S. National Park Service photographs. Credits and original sources are listed below.
 
