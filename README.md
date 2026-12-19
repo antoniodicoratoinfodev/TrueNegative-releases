@@ -29,12 +29,11 @@ Automatic frame detection and custom outlines for mixed formats. Each frame has 
 
 ## Scanner views
 
-| View | Scanner | Film |
-| --- | --- | --- |
-| **Isometric** | [![Three-quarter view of the entire scanner reading frames](assets/preview/scan-isometric.svg)](assets/scan-isometric.webp) | [![Three-quarter close-up of the film advancing under the scanning light](assets/preview/scan-isometric-zoom.svg)](assets/scan-isometric-zoom.webp) |
-| **Front** | [![Full scanner seen from the front during a simulated scan](assets/preview/scan-front.svg)](assets/scan-front.webp) | [![Front close-up of the film holder and moving light](assets/preview/scan-front-zoom.svg)](assets/scan-front-zoom.webp) |
+[![Six synchronised scanner views. Isometric on the left and front on the right, with full scanner, film and Kitten close-ups.](assets/preview/scanner-views.svg)](assets/preview/scanner-views.svg)
 
-<p align="center"><a href="assets/scan-kitten.webp"><img src="assets/preview/scan-kitten.svg" width="490" alt="Front close-up of the Kitten film strip moving through the scanner"></a></p>
+| Isometric | Front |
+| :---: | :---: |
+| [Scanner](assets/scan-isometric.webp) · [Film](assets/scan-isometric-zoom.webp) · [Kitten](assets/scan-isometric-kitten.webp) | [Scanner](assets/scan-front.webp) · [Film](assets/scan-front-zoom.webp) · [Kitten](assets/scan-kitten.webp) |
 
 ## Your film archive
 
