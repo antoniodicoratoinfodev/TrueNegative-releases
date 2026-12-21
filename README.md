@@ -10,6 +10,8 @@
 
 [![The two developed rose photographs side by side in full screen with Tools hidden](assets/truenegative-preview-positive-fullscreen.jpg)](assets/truenegative-preview-positive-fullscreen.jpg)
 
+*These screenshots show TrueNegative 0.1.7 for Mac (build 52) with a simulated scanner.*
+
 ## From negative to positive
 
 Colour and black-and-white film · Automatic conversion · Manual RGB controls · Linear density
@@ -25,7 +27,7 @@ Colour and black-and-white film · Automatic conversion · Manual RGB controls �
 
 Automatic frame detection and custom outlines for mixed formats. Each frame has independent curves, white balance, local masks and an edit history.
 
-[![Two real 35 mm negatives outlined in capture order with the Scanner controls visible](assets/truenegative-scan-workspace.jpg)](assets/truenegative-scan-workspace.jpg)
+[![Two 35 mm rose negatives outlined in capture order with the Scanner controls on the right](assets/truenegative-scan-workspace.jpg)](assets/truenegative-scan-workspace.jpg)
 
 ## Scanner views
 
@@ -39,9 +41,11 @@ Automatic frame detection and custom outlines for mixed formats. Each frame has 
 
 Full-resolution TIFF masters, capture settings and 16-bit sRGB exports. TrueNegative works on its own or alongside [TrueRenderer](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases) for cataloguing and layered retouching.
 
+*Catalogue and Develop in TrueRenderer for Mac (build 164).*
+
 | TrueRenderer · Catalogue | TrueRenderer · Develop |
 | --- | --- |
-| [![Photo catalogue](assets/truerenderer-grid-fullscreen.jpg)](assets/truerenderer-grid-fullscreen.jpg) | [![Full-screen Develop view in TrueRenderer build 155 with a sample landscape](assets/truerenderer-develop-fullscreen.jpg)](assets/truerenderer-develop-fullscreen.jpg) |
+| [![Four landscapes in the TrueRenderer catalogue with camera settings on the right](assets/truerenderer-grid-fullscreen.jpg)](assets/truerenderer-grid-fullscreen.jpg) | [![Grand Teton – Sunrise in TrueRenderer with white balance, Light controls and the filmstrip](assets/truerenderer-develop-fullscreen.jpg)](assets/truerenderer-develop-fullscreen.jpg) |
 
 ## Scanner compatibility
 
