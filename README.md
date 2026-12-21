@@ -10,24 +10,31 @@
 
 [![The two developed rose photographs side by side in full screen with Tools hidden](assets/truenegative-preview-positive-fullscreen.jpg)](assets/truenegative-preview-positive-fullscreen.jpg)
 
-*These screenshots show TrueNegative 0.1.7 for Mac (build 52) with a simulated scanner.*
+*The film previews show TrueNegative 0.1.7 for Mac (build 52) with a simulated scanner.*
 
 ## From negative to positive
 
 Colour and black-and-white film · Automatic conversion · Manual RGB controls · Linear density
 
-| Frame | 35 mm negative | Auto color |
-| :---: | :---: | :---: |
-| **01** | [![Frame 1 · colour negative of a rose](assets/rose-negative.jpg)](assets/rose-negative.jpg) | [![Frame 1 · red rose against a yellow background](assets/rose-positive.jpg)](assets/rose-positive.jpg) |
-| **02** | [![Frame 2 · colour negative of the backlit rose](assets/rose-2-negative.jpg)](assets/rose-2-negative.jpg) | [![Frame 2 · bright pink petals and a diagonal stem after conversion](assets/rose-2-positive.jpg)](assets/rose-2-positive.jpg) |
+| 01 · Negative | 01 · Auto colour | 02 · Negative | 02 · Auto colour |
+| :---: | :---: | :---: | :---: |
+| <a href="assets/rose-negative.jpg"><img src="assets/preview-rose-negative.jpg" width="212" alt="Frame 1 · colour negative of a rose"></a> | <a href="assets/rose-positive.jpg"><img src="assets/preview-rose-positive.jpg" width="212" alt="Frame 1 · red rose against a warm yellow background"></a> | <a href="assets/rose-2-negative.jpg"><img src="assets/preview-rose-2-negative.jpg" width="212" alt="Frame 2 · colour negative of a backlit rose"></a> | <a href="assets/rose-2-positive.jpg"><img src="assets/preview-rose-2-positive.jpg" width="212" alt="Frame 2 · sunlight on pink petals and a diagonal stem"></a> |
 
-*Retouched previews of two 35 mm frames scanned with an Epson Perfection 2480 Photo.*
+Select a frame to open the full editing workspace. These retouched previews come from two 35 mm frames scanned with an Epson Perfection 2480 Photo.
 
 ## Batch scanning
 
 Automatic frame detection and custom outlines for mixed formats. Each frame has independent curves, white balance, local masks and an edit history.
 
 [![Two 35 mm rose negatives outlined in capture order with the Scanner controls on the right](assets/truenegative-scan-workspace.jpg)](assets/truenegative-scan-workspace.jpg)
+
+### Arrange your workspace
+
+Move the tools to either side in **Appearance**. These two views show the same scanner in TrueNegative for Mac (build 53).
+
+| Standard · tools on the right | White 80% · tools on the left |
+| --- | --- |
+| <a href="assets/scanner-standard.jpg"><img src="assets/scanner-standard.jpg" width="420" alt="Dark scanner workspace with controls on the right"></a> | <a href="assets/scanner-white-80.jpg"><img src="assets/scanner-white-80.jpg" width="420" alt="Light scanner workspace with controls on the left"></a> |
 
 ## Scanner views
 
