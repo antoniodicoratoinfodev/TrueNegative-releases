@@ -6,11 +6,25 @@
 
 <p align="center">Up to <strong>36 frames in one batch</strong>, each with its own colour, contrast and crop.<br>TrueNegative keeps the original TIFF masters together by roll.</p>
 
-<p align="center"><a href="mailto:truerenderer@gmail.com?subject=TrueNegative%20pricing"><strong>Request pricing</strong></a> · <a href="#from-negative-to-positive">Before and after</a> · <a href="#mac-preview">Mac preview · Colour &amp; restoration</a> · <a href="#scanner-compatibility">Scanner compatibility</a></p>
+<p align="center"><strong><a href="#downloads">Download the Mac beta</a></strong> · <a href="mailto:truerenderer@gmail.com?subject=TrueNegative%20pricing"><strong>Request pricing</strong></a> · <a href="#from-negative-to-positive">Before and after</a> · <a href="#mac-beta">Mac beta · Colour &amp; restoration</a> · <a href="#scanner-compatibility">Scanner compatibility</a></p>
 
 [![The two developed rose photographs side by side in full screen with Tools hidden](assets/truenegative-preview-positive-fullscreen.jpg)](assets/truenegative-preview-positive-fullscreen.jpg)
 
 *Two 35 mm frames scanned with an Epson Perfection 2480 Photo. The workspace previews use a simulated scanner in TrueNegative 0.1.7 for Mac, builds 52 and 53.*
+
+## Downloads
+
+<!-- macos-download:start -->
+
+| Platform | Download | Version |
+|---|---|---|
+| **macOS · Apple Silicon** | **[Download for Mac — Installer PKG · 63 MB](https://github.com/antoniodicoratoinfodev/TrueNegative-releases/releases/download/v0.3.1.0.65-macos.20261222/TrueNegative-0.3.1.0.65-macos-arm64.pkg)** | 0.3.1.0.65 · Beta |
+
+<!-- macos-download:end -->
+
+**[Request beta access](mailto:truerenderer@gmail.com?subject=TrueNegative%20beta%20access)** · [Scanner compatibility](#scanner-compatibility) · [Release notes](https://github.com/antoniodicoratoinfodev/TrueNegative-releases/releases/tag/v0.3.1.0.65-macos.20261222) · [SHA-256 checksum](https://github.com/antoniodicoratoinfodev/TrueNegative-releases/releases/download/v0.3.1.0.65-macos.20261222/SHA256SUMS.txt)
+
+macOS 13 or later. Sign-in is required. The PKG is unsigned. The app is ad-hoc signed and has not been notarised.
 
 ## From negative to positive
 
@@ -53,9 +67,9 @@ Six themes, three icon styles, four tab styles and a resizable panel on either s
 | --- | --- |
 | <a href="assets/scanner-standard.jpg"><img src="assets/scanner-standard.jpg" width="420" alt="Dark scanner workspace with controls on the right"></a> | <a href="assets/scanner-white-80.jpg"><img src="assets/scanner-white-80.jpg" width="420" alt="Light scanner workspace with controls on the left"></a> |
 
-## Mac preview
+## Mac beta
 
-*TrueNegative 0.1.7 for Mac · Development preview, build 64. The gallery shows earlier builds.*
+*TrueNegative 0.3.1.0.65 for Apple Silicon. The gallery shows earlier builds.*
 
 [Colour across a roll](#one-roll-different-light) · [Restoration](#dust-scratches-and-film-grain) · [Multipass and exposure options](#scanner-compatibility)
 
@@ -135,7 +149,7 @@ During capture, the scanner animation shows the full device or a close-up of the
 
 Each **full-resolution TIFF master** comes with a record of the scan settings. TrueNegative exports the finished photograph as a separate **16-bit sRGB TIFF**, leaving the original scan ready for a fresh edit.
 
-**Roll archive** (Mac preview) · Rolls saved from build 53 onwards reopen from their original folder under the same user profile, with the capture settings for each frame. The TIFF workspace recognises compatible RGB and greyscale ICC profiles.
+**Roll archive** (Mac beta) · Rolls saved from build 53 onwards reopen from their original folder under the same user profile, with the capture settings for each frame. The TIFF workspace recognises compatible RGB and greyscale ICC profiles.
 
 TrueNegative works on its own. With the combined plan, a roll can go straight to [TrueRenderer](https://github.com/antoniodicoratoinfodev/TrueRenderer-releases) for cataloguing and layered retouching, with each frame’s initial development settings in place. Simulated exposures stay with the exported TrueNegative copy.
 
@@ -152,7 +166,7 @@ TrueNegative works on its own. With the combined plan, a roll can go straight to
 Batch scanning requires a compatible SANE driver and `scanimage`. Film requires transparency support. Resolution and bit depth depend on the scanner and driver.
 
 <details>
-<summary><strong>Additional capture options in the Mac preview</strong></summary>
+<summary><strong>Additional capture options in the Mac beta</strong></summary>
 
 | Capture option | What it brings to the scan |
 | --- | --- |
