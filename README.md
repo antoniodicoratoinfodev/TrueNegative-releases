@@ -52,12 +52,9 @@ An unexposed edge of film gives the strip a common base. A neutral sample sets w
 
 *The TIFF workspace pairs a full-resolution master with an RGB histogram and film controls. Automatic cleanup targets dust and small marks.*
 
-<details>
-<summary><strong>Film conversion, tone and detail</strong></summary>
+#### Film conversion, tone and detail
 
 The RGB histogram shows how black points, density ranges, midpoint and contrast shape the positive. A descending point curve offers another way to invert a scan. Crop, geometry, optics, sharpening and advanced colour controls are independent for each frame. Individual adjustments can be switched off and restored with their values intact.
-
-</details>
 
 ### Workspace layouts
 
@@ -79,49 +76,35 @@ The warmth of a late afternoon can carry through a roll without making every fra
 
 **Check series** shows which open TIFFs would change and which need individual attention. A style card can preserve the light in each frame, protect skin tones and neutrals, and travel between TrueNegative and TrueRenderer.
 
-<details>
-<summary><strong>Colour matching and comparison across a roll</strong></summary>
-
 A whole frame, a selected area or a single face can guide the light measurement. Optional local memory keeps preferences and feedback by project or film stock. Colour strength and the balance of shadows, midtones and highlights remain adjustable. A compatible global colour layer can be copied into a reusable card. Before-and-after palettes and warnings for new colours outside sRGB help assess the result. An optional companion client can propose the grade for just the frames matching a description.
-
-</details>
 
 ### Dust, scratches and film grain
 
 A fine scratch can run alongside a strand of hair. The **Isolated marks only** filter prioritises likely defects. A wider search flags less certain areas for review. A synchronised **1:1 view** pairs the full frame with a close-up of the repair and its source texture. You decide what to keep.
 
-<details>
-<summary><strong>Restoration, portrait detail and protected areas</strong></summary>
+#### Restoration, portrait detail and protected areas
 
 - **Scan cleanup** offers sensitivity, strength and protected areas. Maps highlight possible dust, scratches, halos, noise and changes in sharpness, colour and texture.
 - **Scratch repair** checks the path and both edges against the sampled area. Clone and healing strokes can be compared with the original. Portrait checks compare skin texture and colour at the same points before and after an edit.
 - **Compare repairs** tests up to four source areas with cloning, healing or both in sequence. It checks for remaining marks across the width of the scratch and can recommend keeping the original.
 
-</details>
-
 **No extra AI subscription is required.** If your existing AI subscription includes image editing, **Generate and edit** lets you copy the image and instructions to your provider’s app and paste the result back. You can also run AI models locally on your Mac without a subscription or usage credits.
 
 Optional image API requests require your confirmation and may be billed separately by the provider.
 
-<details>
-<summary><strong>Generate and edit · removal, fill, border expansion and text to image</strong></summary>
+### Generate and edit
 
 A torn corner of a print can be filled using the surrounding scene as a guide. Other options remove an object, extend the borders, transform the whole image or create an image from text. Up to three variants can be compared at adjustable opacity, with checks for seams and changes in grain. Generated detail is an interpretation. A new layered project or 16-bit PNG keeps it separate from the TIFF master.
 
 The built-in manager downloads, verifies and removes six optional model profiles on Apple Silicon with Python 3. LaMa specialises in repairs. SD 1.5, SDXL, SDXL Lightning, FLUX.2 Klein 4B and Z-Image Turbo support local creation up to 4,096 × 4,096 px.
 
-</details>
-
-<details>
-<summary><strong>Assisted scanning and connected tools</strong></summary>
+### Assisted scanning and connected tools
 
 The assistant can review driver settings, adjust frame outlines and capture order, rotate the overview and sample the film base and white balance. Starting a physical scan requires separate confirmation.
 
 **Film analysis** compares film base, density and colour shifts across scans. Measurements include a waveform, vectorscope, false colour and ΔE00 colour differences. An authorised client can compare up to eight edit variants against clipping and texture limits.
 
 Direct commands and measurements work without an AI model. The assistant can also use a local vision model or an optional external service. Time-limited access through the local API, CLI or MCP supports continuous review and a virtual pointer for samples and strokes. On a native TIFF, proposals can include local masks, brush strokes and a handwritten signature. The photographer reviews the changes in TrueNegative.
-
-</details>
 
 ### A note from Antonio on photography and AI
 
@@ -165,8 +148,7 @@ TrueNegative works on its own. With the combined plan, a roll can go straight to
 
 Batch scanning requires a compatible SANE driver and `scanimage`. Film requires transparency support. Resolution and bit depth depend on the scanner and driver.
 
-<details>
-<summary><strong>Additional capture options in the Mac beta</strong></summary>
+### Additional capture options in the Mac beta
 
 | Capture option | What it brings to the scan |
 | --- | --- |
@@ -177,8 +159,6 @@ Batch scanning requires a compatible SANE driver and `scanimage`. Film requires 
 | **Simulated exposures** | Three, five or seven virtual exposures (±1, ±2 or ±3 EV) from one TIFF, with separate strength and noise controls. This changes the positive without another scan and cannot recover detail clipped in every reading. |
 
 Searchable settings show each scanner’s sources, resolutions and bit depths. Driver checks flag inactive or read-only options. The macOS scanner panel can also bring TIFFs from compatible local or network scanners into a roll. TrueNegative manages multiple physical readings through SANE.
-
-</details>
 
 **[Check compatibility and request a quote](mailto:truerenderer@gmail.com?subject=TrueNegative%20compatibility%20and%20pricing)** · [Full workspace](assets/truenegative-scanner-ready.jpg)
 
