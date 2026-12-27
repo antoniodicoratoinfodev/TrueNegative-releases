@@ -56,6 +56,8 @@ An unexposed edge of film gives the strip a common base. A neutral sample sets w
 
 The RGB histogram shows how black points, density ranges, midpoint and contrast shape the positive. A descending point curve offers another way to invert a scan. Crop, geometry, optics, sharpening and advanced colour controls are independent for each frame. Individual adjustments can be switched off and restored with their values intact.
 
+In the **Mac preview**, **Develop** and **TIFF** share the same histogram controls. Red, green and blue keep a common scale, so a peak is easy to compare from one channel to the next.
+
 ### Workspace layouts
 
 Six themes, three icon styles, four tab styles and a resizable panel on either side shape the workspace. Both layouts below show the same scanner in Mac build 53.
@@ -69,6 +71,8 @@ Six themes, three icon styles, four tab styles and a resizable panel on either s
 *TrueNegative 0.3.1.0.65 for Apple Silicon. The gallery shows earlier builds.*
 
 [Colour across a roll](#one-roll-different-light) · [Restoration](#dust-scratches-and-film-grain) · [Multipass and exposure options](#scanner-compatibility)
+
+**Workspace preferences** (Mac preview) · The menu groups scanner, roll and workspace settings by category. Develop has ten switch styles, with a round graphite button as the default. When opened from TrueRenderer, TrueNegative follows its theme, icons, tabs and switches. On its own, it remembers its own appearance settings.
 
 ### One roll, different light
 
